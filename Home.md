@@ -1,0 +1,1 @@
+This is a repository for the test suite for DirectXTex on [CodePlex](http://go.microsoft.com/fwlink/?LinkId=248926) and [GitHub](https://github.com/Microsoft/DirectXTex).
