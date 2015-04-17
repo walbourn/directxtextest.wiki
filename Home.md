@@ -4,6 +4,7 @@ _Test media is not included in the repository._
 
 # Setup
 
-* Clone the DirectXTex project to a directory `mypath\DirectXTex`
-* `cd mypath\DirectXTex`
+* `cd mypath`
+* `git clone https://github.com/Microsoft/DirectXTex.git`
+* `cd DirectXTex`
 * `git clone https://github.com/walbourn/directxtextest.git Tests`
