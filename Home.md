@@ -9,4 +9,4 @@ This is a repository for the test suite for DirectXTex on [GitHub](https://githu
 
 # Media
 
-Test media is not included in the repository, so most of these tests will fail without access to the media server.
+Test media is not included in the repository, so most of these tests will fail without access to the media server. A copy of these files are hosted [here](https://github.com/walbourn/directxtexmedia).
