@@ -6,6 +6,7 @@ This is a repository for the test suite for DirectXTex on [GitHub](https://githu
 * `git clone https://github.com/Microsoft/DirectXTex.git`
 * `cd DirectXTex`
 * `git clone https://github.com/walbourn/directxtextest.git Tests`
+* `git clone https://github.com/Microsoft/DirectXTex.wiki.git wiki`
 
 # Media
 
