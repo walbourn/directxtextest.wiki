@@ -11,3 +11,11 @@ This is a repository for the test suite for DirectXTex on [GitHub](https://githu
 # Media
 
 Test media is not included in the repository, so most of these tests will fail without access to the media server. A copy of these test files are hosted [here](https://github.com/walbourn/directxtexmedia).
+
+# Cleanup
+
+The UWP test is deployed for testing, and will remain on your system until it is uninstalled. To remove it, you can use the following PowerShell script:
+
+```
+Get-AppxPackage 495f7f17-811a-4ad8-94ec-95efaab448ed | Remove-AppxPackage
+```
