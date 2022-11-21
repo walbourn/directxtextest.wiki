@@ -9,6 +9,8 @@ This is a repository for the test suite for DirectXTex on [GitHub](https://githu
 * `git clone https://github.com/walbourn/directxtextest.git Tests`
 * `git clone https://github.com/Microsoft/DirectXTex.wiki.git wiki`
 
+Create an environment variable ``DIRECTXTEX_MEDIA_PATH`` to point to the clone of **directxtexmedia**.
+
 # Media
 
 Test media is not included in the repository. A copy of these test files are hosted [here](https://github.com/walbourn/directxtexmedia).
