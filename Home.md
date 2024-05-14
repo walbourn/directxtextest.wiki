@@ -15,6 +15,17 @@ Create an environment variable ``DIRECTXTEX_MEDIA_PATH`` to point to the clone o
 
 Test media is not included in the repository. A copy of these test files are hosted [here](https://github.com/walbourn/directxtexmedia).
 
+# Running tests
+
+CTest is supported
+
+```
+cd DirectXTex
+cmake --preset=x64-Debug
+cmake build out\build\x64-Debug
+ctest --preset=x64-Debug
+```
+
 # Cleanup
 
 The UWP test is deployed for testing, and will remain on your system until it is uninstalled. To remove it, you can use the following PowerShell script:
