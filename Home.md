@@ -2,12 +2,17 @@ This is a repository for the test suite for DirectXTex on [GitHub](https://githu
 
 # Setup
 
-* `cd mypath`
-* `git clone https://github.com/walbourn/directxtexmedia.git`  (requires git-LFS)
-* `git clone https://github.com/Microsoft/DirectXTex.git`
-* `cd DirectXTex`
-* `git clone https://github.com/walbourn/directxtextest.git Tests`
-* `git clone https://github.com/Microsoft/DirectXTex.wiki.git wiki`
+* Install git
+* Install and initialize git-LFS
+* Install CMake, Ninja, and MSVC or clang/LLVM for Windows
+
+```
+git clone https://github.com/walbourn/directxtexmedia.git`  (requires git-LFS)
+git clone https://github.com/Microsoft/DirectXTex.git
+cd DirectXTex
+git clone https://github.com/walbourn/directxtextest.git Tests
+git clone https://github.com/Microsoft/DirectXTex.wiki.git wiki
+```
 
 Create an environment variable ``DIRECTXTEX_MEDIA_PATH`` to point to the clone of **directxtexmedia**.
 
