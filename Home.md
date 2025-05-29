@@ -27,7 +27,7 @@ CTest is supported
 ```
 cd DirectXTex
 cmake --preset=x64-Debug
-cmake build out\build\x64-Debug
+cmake --build out\build\x64-Debug
 ctest --preset=x64-Debug
 ```
 
